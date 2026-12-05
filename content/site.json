@@ -1,0 +1,13 @@
+{
+  "languages": ["kk", "ru", "en"],
+  "defaultLanguage": "en",
+  "pages": ["index", "education", "subjects", "activities", "projects", "plans", "contact"],
+  "baseUrl": "https://[[FILL: student-id]].freedev.app",
+  "contact": {
+    "email": "[[FILL: public contact email]]",
+    "github": "[[FILL: GitHub profile URL]]",
+    "linkedin": ""
+  },
+  "repository": "[[FILL: repository URL]]",
+  "lastUpdated": "2026-12-05"
+}

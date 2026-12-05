@@ -1,0 +1,237 @@
+{
+  "lang": "en",
+  "name": "English",
+  "short": "EN",
+  "person": "Alikhan Zhanybekov",
+  "ui": {
+    "skip": "Skip to main content",
+    "menu": "Menu",
+    "language": "Language",
+    "mainNav": "Main navigation",
+    "home": "Home page",
+    "footerPrivacy": "No cookies, analytics or trackers.",
+    "lastUpdated": "Last updated",
+    "privacyLink": "Privacy statement",
+    "source": "Source code",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "This page does not exist. Use the menu or go back to the home page.",
+    "noJs": "The contact form needs JavaScript. You can still write to the email address above."
+  },
+  "nav": {
+    "index": "Home",
+    "education": "Education",
+    "subjects": "Subjects",
+    "activities": "Activities",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "pages": {
+    "index": {
+      "title": "Alikhan Zhanybekov — KBTU student and software engineer",
+      "description": "Personal website of Alikhan Zhanybekov: KBTU student and Java / Spring Boot software engineer.",
+      "h1": "Alikhan Zhanybekov",
+      "lead": "KBTU student and software engineer. I build backend services in Java and Spring Boot and like turning business processes into reliable systems.",
+      "cardsHeading": "On this site"
+    },
+    "education": {
+      "title": "Education — Alikhan Zhanybekov",
+      "description": "Education of Alikhan Zhanybekov: KBTU major and previous high school.",
+      "summary": "KBTU, my major and my previous school.",
+      "h1": "Education",
+      "sections": [
+        {
+          "heading": "University",
+          "items": [
+            {
+              "title": "Kazakh-British Technical University (KBTU)",
+              "meta": "School of Information Technology and Engineering",
+              "text": "Major: [[FILL: major and year of study]]."
+            },
+            {
+              "title": "Study combined with work",
+              "meta": "KBTU production internship",
+              "text": "I study while working as a software engineer. In the KBTU production-internship program I connect course topics, such as enterprise architecture and backend frameworks, with real tasks from my job."
+            }
+          ]
+        },
+        {
+          "heading": "High school",
+          "items": [
+            {
+              "title": "[[FILL: high school name]]",
+              "meta": "[[FILL: city, graduation year]]",
+              "text": "[[FILL: one sentence about the school, for example its profile]]"
+            }
+          ]
+        }
+      ]
+    },
+    "subjects": {
+      "title": "Subjects — Alikhan Zhanybekov",
+      "description": "Completed and current KBTU subjects of Alikhan Zhanybekov with short descriptions.",
+      "summary": "Completed and current courses with short descriptions.",
+      "h1": "Subjects",
+      "sections": [
+        {
+          "heading": "Current courses",
+          "items": [
+            {
+              "title": "Software Engineering",
+              "meta": "Fall 2026",
+              "text": "Requirements, UML design, testing and release management. This website is my individual project for the course."
+            },
+            {
+              "title": "FEE I — laboratory course",
+              "meta": "Fall 2026",
+              "text": "Electrical circuit labs in NI Multisim and on NI ELVIS III hardware, with lab reports written in English."
+            }
+          ]
+        },
+        {
+          "heading": "Completed courses",
+          "items": [
+            {
+              "title": "[[FILL: completed subject 1]]",
+              "meta": "[[FILL: semester]]",
+              "text": "[[FILL: what you learned]]"
+            },
+            {
+              "title": "[[FILL: completed subject 2]]",
+              "meta": "[[FILL: semester]]",
+              "text": "[[FILL: what you learned]]"
+            },
+            {
+              "title": "[[FILL: completed subject 3]]",
+              "meta": "[[FILL: semester]]",
+              "text": "[[FILL: what you learned]]"
+            }
+          ]
+        }
+      ]
+    },
+    "activities": {
+      "title": "Hobbies, achievements and activities — Alikhan Zhanybekov",
+      "description": "Hobbies, achievements and extracurricular activities of Alikhan Zhanybekov.",
+      "summary": "Hobbies, achievements and life outside lectures.",
+      "h1": "Hobbies, achievements and activities",
+      "sections": [
+        {
+          "heading": "Hobbies",
+          "items": [
+            { "title": "[[FILL: hobby 1]]", "meta": "", "text": "[[FILL: one sentence]]" },
+            { "title": "[[FILL: hobby 2]]", "meta": "", "text": "[[FILL: one sentence]]" }
+          ]
+        },
+        {
+          "heading": "Achievements",
+          "items": [
+            {
+              "title": "Software engineer while studying",
+              "meta": "Tele2",
+              "text": "I work full-cycle on backend services: architecture, discussions with the business side, development, support and roll-out of new features."
+            },
+            { "title": "[[FILL: achievement]]", "meta": "[[FILL: year]]", "text": "[[FILL: one sentence]]" }
+          ]
+        },
+        {
+          "heading": "Extracurricular activities",
+          "items": [
+            { "title": "[[FILL: club, volunteering or event]]", "meta": "[[FILL: period]]", "text": "[[FILL: your role]]" }
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects and skills — Alikhan Zhanybekov",
+      "description": "Projects and technical skills of Alikhan Zhanybekov: Java, Spring Boot, databases, testing and monitoring.",
+      "summary": "What I build and the tools I use.",
+      "h1": "Projects and skills",
+      "sections": [
+        {
+          "heading": "Projects",
+          "items": [
+            {
+              "title": "This website",
+              "meta": "HTML, CSS, JavaScript, Python build script",
+              "text": "A static three-language site generated from content files, tested with automated checks and deployed on InfinityFree.",
+              "link": "repository",
+              "linkText": "Source code"
+            },
+            {
+              "title": "Group-operations execution service",
+              "meta": "Work project · Java, Spring Boot, Oracle, PostgreSQL",
+              "text": "I move legacy service-check logic into a new API and worker service. The API collects the input data, the worker runs the business rules and returns a structured result. Covered by JUnit and Mockito tests. Internal code, so no link."
+            },
+            {
+              "title": "Device registration service",
+              "meta": "Work project · Spring Boot, Grafana",
+              "text": "I develop and support the service and watch its health in Grafana dashboards. Internal code, so no link."
+            }
+          ]
+        },
+        {
+          "heading": "Skills",
+          "tags": ["Java", "Spring Boot", "Oracle", "PostgreSQL", "SQL procedures", "LDAP authentication", "JUnit", "Mockito", "Grafana", "Git", "HTML", "CSS", "JavaScript"]
+        }
+      ]
+    },
+    "plans": {
+      "title": "Future plans — Alikhan Zhanybekov",
+      "description": "Study and career plans of Alikhan Zhanybekov.",
+      "summary": "Where I want to grow next.",
+      "h1": "Future plans",
+      "sections": [
+        {
+          "heading": "Study",
+          "items": [
+            {
+              "title": "Software architecture",
+              "meta": "",
+              "text": "I am interested in how large systems are designed, so I am considering the Enterprise Architecture elective (TOGAF, ArchiMate)."
+            },
+            { "title": "[[FILL: study goal]]", "meta": "", "text": "[[FILL: one sentence]]" }
+          ]
+        },
+        {
+          "heading": "Career",
+          "items": [
+            { "title": "[[FILL: career goal]]", "meta": "", "text": "[[FILL: one or two sentences]]" }
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact — Alikhan Zhanybekov",
+      "description": "How to contact Alikhan Zhanybekov and the privacy statement of this website.",
+      "summary": "Email, professional links and privacy statement.",
+      "h1": "Contact",
+      "lead": "The best way to reach me is by email. I usually answer within a few days.",
+      "channelsHeading": "Links",
+      "emailLabel": "Email",
+      "githubLabel": "GitHub",
+      "linkedinLabel": "LinkedIn",
+      "formHeading": "Write a message",
+      "formNote": "The form does not send anything to a server. It checks your input and opens your email app with the message ready to send.",
+      "form": {
+        "name": "Your name",
+        "email": "Your email",
+        "message": "Message",
+        "submit": "Open in email app",
+        "subject": "Message from personal website",
+        "errName": "Please enter your name (2–80 characters).",
+        "errEmail": "Please enter a valid email address, for example name@example.com.",
+        "errMessage": "Please write a message of 10–2000 characters.",
+        "errSummary": "Please fix the highlighted fields.",
+        "success": "Your email app should open now. If nothing happens, write to the address above."
+      },
+      "privacyHeading": "Privacy statement",
+      "privacy": [
+        "This website has no cookies, analytics, trackers or third-party scripts.",
+        "The contact form does not store or send your data: everything stays in your browser until you send the email yourself.",
+        "I publish only my name, education, studies and professional information. I do not publish my phone number, address, grades or documents.",
+        "The hosting provider (InfinityFree) may keep standard server logs, such as IP addresses, under its own policy."
+      ]
+    }
+  }
+}
