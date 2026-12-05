@@ -46,7 +46,7 @@
             {
               "title": "Казахстанско-Британский технический университет (КБТУ)",
               "meta": "Школа информационных технологий и инженерии",
-              "text": "Специальность: [[FILL: major and year of study]]."
+              "text": "Специальность: Вычислительная техника и программное обеспечение (ВТиПО), 3 курс."
             },
             {
               "title": "Учёба вместе с работой",
@@ -61,7 +61,7 @@
             {
               "title": "[[FILL: high school name]]",
               "meta": "[[FILL: city, graduation year]]",
-              "text": "[[FILL: one sentence about the school, for example its profile]]"
+              "text": "Окончил школу с наградой «Алтын белгі» за отличную учёбу."
             }
           ]
         }
@@ -92,19 +92,24 @@
           "heading": "Пройденные курсы",
           "items": [
             {
-              "title": "[[FILL: completed subject 1]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Web Development",
+              "meta": "Пройден",
+              "text": "Создание веб-страниц и приложений: HTML, CSS, JavaScript и модель клиент–сервер."
             },
             {
-              "title": "[[FILL: completed subject 2]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Operating Systems",
+              "meta": "Пройден",
+              "text": "Процессы, потоки, управление памятью, файловые системы и то, как программы используют ОС."
             },
             {
-              "title": "[[FILL: completed subject 3]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Объектно-ориентированное программирование",
+              "meta": "Пройден",
+              "text": "Классы, инкапсуляция, наследование, полиморфизм и проектирование кода вокруг объектов."
+            },
+            {
+              "title": "Calculus",
+              "meta": "Пройден",
+              "text": "Пределы, производные и интегралы и их применение для описания изменений."
             }
           ]
         }
@@ -119,25 +124,46 @@
         {
           "heading": "Хобби",
           "items": [
-            { "title": "[[FILL: hobby 1]]", "meta": "", "text": "[[FILL: one sentence]]" },
-            { "title": "[[FILL: hobby 2]]", "meta": "", "text": "[[FILL: one sentence]]" }
+            {
+              "title": "Баскетбол и волейбол",
+              "meta": "",
+              "text": "В школьные годы играл в баскетбол, сейчас играю ещё и в волейбол."
+            },
+            {
+              "title": "Гитара и укулеле",
+              "meta": "",
+              "text": "В свободное время играю на гитаре и укулеле."
+            }
           ]
         },
         {
           "heading": "Достижения",
           "items": [
             {
-              "title": "Инженер-программист во время учёбы",
-              "meta": "Tele2",
-              "text": "Работаю над бэкенд-сервисами на всём цикле: архитектура, обсуждение с бизнесом, разработка, сопровождение и внедрение новых механизмов."
+              "title": "Алтын белгі",
+              "meta": "Школа",
+              "text": "Окончил школу с наградой «Алтын белгі»."
             },
-            { "title": "[[FILL: achievement]]", "meta": "[[FILL: year]]", "text": "[[FILL: one sentence]]" }
+            {
+              "title": "Java backend-разработчик в Tele2",
+              "meta": "С 2026 года",
+              "text": "Работаю над боевыми бэкенд-сервисами параллельно с учёбой: архитектура, обсуждение с бизнесом, разработка, сопровождение и внедрение новых механизмов."
+            }
           ]
         },
         {
           "heading": "Внеучебная деятельность",
           "items": [
-            { "title": "[[FILL: club, volunteering or event]]", "meta": "[[FILL: period]]", "text": "[[FILL: your role]]" }
+            {
+              "title": "Tech Orda",
+              "meta": "2025–2026",
+              "text": "Выпускник образовательной IT-программы Tech Orda."
+            },
+            {
+              "title": "Kaspi Lab",
+              "meta": "2026",
+              "text": "Выпускник Kaspi Lab."
+            }
           ]
         }
       ]
@@ -172,7 +198,21 @@
         },
         {
           "heading": "Навыки",
-          "tags": ["Java", "Spring Boot", "Oracle", "PostgreSQL", "SQL-процедуры", "LDAP-аутентификация", "JUnit", "Mockito", "Grafana", "Git", "HTML", "CSS", "JavaScript"]
+          "tags": [
+            "Java",
+            "Spring Boot",
+            "Oracle",
+            "PostgreSQL",
+            "SQL-процедуры",
+            "LDAP-аутентификация",
+            "JUnit",
+            "Mockito",
+            "Grafana",
+            "Git",
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ]
         }
       ]
     },
@@ -189,14 +229,17 @@
               "title": "Архитектура ПО",
               "meta": "",
               "text": "Мне интересно, как проектируются большие системы, поэтому рассматриваю электив Enterprise Architecture (TOGAF, ArchiMate)."
-            },
-            { "title": "[[FILL: study goal]]", "meta": "", "text": "[[FILL: one sentence]]" }
+            }
           ]
         },
         {
           "heading": "Карьера",
           "items": [
-            { "title": "[[FILL: career goal]]", "meta": "", "text": "[[FILL: one or two sentences]]" }
+            {
+              "title": "Международная разработка ПО и ИИ",
+              "meta": "",
+              "text": "Дальше хочу работать в международной компании инженером-программистом или ИИ-инженером."
+            }
           ]
         }
       ]

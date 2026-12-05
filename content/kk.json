@@ -46,7 +46,7 @@
             {
               "title": "Қазақстан-Британ техникалық университеті (ҚБТУ)",
               "meta": "Ақпараттық технологиялар және инженерия мектебі",
-              "text": "Мамандық: [[FILL: major and year of study]]."
+              "text": "Мамандық: Есептеу техникасы және бағдарламалық қамтамасыз ету (ВТиПО), 3-курс."
             },
             {
               "title": "Оқу мен жұмыс қатар",
@@ -61,7 +61,7 @@
             {
               "title": "[[FILL: high school name]]",
               "meta": "[[FILL: city, graduation year]]",
-              "text": "[[FILL: one sentence about the school, for example its profile]]"
+              "text": "Мектепті үздік оқығаны үшін «Алтын белгі» наградасымен бітірдім."
             }
           ]
         }
@@ -92,19 +92,24 @@
           "heading": "Аяқталған курстар",
           "items": [
             {
-              "title": "[[FILL: completed subject 1]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Web Development",
+              "meta": "Аяқталды",
+              "text": "Веб-беттер мен қосымшалар жасау: HTML, CSS, JavaScript және клиент–сервер моделі."
             },
             {
-              "title": "[[FILL: completed subject 2]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Operating Systems",
+              "meta": "Аяқталды",
+              "text": "Процестер, ағындар, жадты басқару, файлдық жүйелер және бағдарламалардың ОЖ-ны қалай пайдаланатыны."
             },
             {
-              "title": "[[FILL: completed subject 3]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Объектіге бағытталған бағдарламалау",
+              "meta": "Аяқталды",
+              "text": "Кластар, инкапсуляция, мұрагерлік, полиморфизм және кодты объектілер төңірегінде жобалау."
+            },
+            {
+              "title": "Calculus",
+              "meta": "Аяқталды",
+              "text": "Шектер, туындылар және интегралдар, оларды өзгерістерді сипаттауға қолдану."
             }
           ]
         }
@@ -119,25 +124,46 @@
         {
           "heading": "Хобби",
           "items": [
-            { "title": "[[FILL: hobby 1]]", "meta": "", "text": "[[FILL: one sentence]]" },
-            { "title": "[[FILL: hobby 2]]", "meta": "", "text": "[[FILL: one sentence]]" }
+            {
+              "title": "Баскетбол және волейбол",
+              "meta": "",
+              "text": "Мектеп кезінде баскетбол ойнадым, қазір волейбол да ойнаймын."
+            },
+            {
+              "title": "Гитара және укулеле",
+              "meta": "",
+              "text": "Бос уақытымда гитара мен укулеле ойнаймын."
+            }
           ]
         },
         {
           "heading": "Жетістіктер",
           "items": [
             {
-              "title": "Оқу кезінде бағдарламалық жасақтама инженері",
-              "meta": "Tele2",
-              "text": "Бэкенд-сервистермен толық цикл бойынша жұмыс істеймін: архитектура, бизнеспен талқылау, әзірлеу, сүйемелдеу және жаңа механизмдерді енгізу."
+              "title": "Алтын белгі",
+              "meta": "Мектеп",
+              "text": "Мектепті «Алтын белгі» наградасымен бітірдім."
             },
-            { "title": "[[FILL: achievement]]", "meta": "[[FILL: year]]", "text": "[[FILL: one sentence]]" }
+            {
+              "title": "Tele2-де Java backend-әзірлеуші",
+              "meta": "2026 жылдан бері",
+              "text": "Оқумен қатар өндірістік бэкенд-сервистермен жұмыс істеймін: архитектура, бизнеспен талқылау, әзірлеу, сүйемелдеу және жаңа механизмдерді енгізу."
+            }
           ]
         },
         {
           "heading": "Сабақтан тыс іс-шаралар",
           "items": [
-            { "title": "[[FILL: club, volunteering or event]]", "meta": "[[FILL: period]]", "text": "[[FILL: your role]]" }
+            {
+              "title": "Tech Orda",
+              "meta": "2025–2026",
+              "text": "Tech Orda IT-білім беру бағдарламасының түлегі."
+            },
+            {
+              "title": "Kaspi Lab",
+              "meta": "2026",
+              "text": "Kaspi Lab түлегі."
+            }
           ]
         }
       ]
@@ -172,7 +198,21 @@
         },
         {
           "heading": "Дағдылар",
-          "tags": ["Java", "Spring Boot", "Oracle", "PostgreSQL", "SQL процедуралары", "LDAP аутентификациясы", "JUnit", "Mockito", "Grafana", "Git", "HTML", "CSS", "JavaScript"]
+          "tags": [
+            "Java",
+            "Spring Boot",
+            "Oracle",
+            "PostgreSQL",
+            "SQL процедуралары",
+            "LDAP аутентификациясы",
+            "JUnit",
+            "Mockito",
+            "Grafana",
+            "Git",
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ]
         }
       ]
     },
@@ -189,14 +229,17 @@
               "title": "Бағдарламалық жасақтама архитектурасы",
               "meta": "",
               "text": "Ірі жүйелердің қалай жобаланатыны маған қызық, сондықтан Enterprise Architecture (TOGAF, ArchiMate) элективін қарастырып жүрмін."
-            },
-            { "title": "[[FILL: study goal]]", "meta": "", "text": "[[FILL: one sentence]]" }
+            }
           ]
         },
         {
           "heading": "Мансап",
           "items": [
-            { "title": "[[FILL: career goal]]", "meta": "", "text": "[[FILL: one or two sentences]]" }
+            {
+              "title": "Халықаралық компанияда бағдарламалық және ЖИ инженериясы",
+              "meta": "",
+              "text": "Енді халықаралық компанияда бағдарламалық жасақтама инженері немесе ЖИ-инженері болып жұмыс істегім келеді."
+            }
           ]
         }
       ]

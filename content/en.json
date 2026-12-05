@@ -46,7 +46,7 @@
             {
               "title": "Kazakh-British Technical University (KBTU)",
               "meta": "School of Information Technology and Engineering",
-              "text": "Major: [[FILL: major and year of study]]."
+              "text": "Major: Computing Systems and Software (ВТиПО), 3rd year."
             },
             {
               "title": "Study combined with work",
@@ -61,7 +61,7 @@
             {
               "title": "[[FILL: high school name]]",
               "meta": "[[FILL: city, graduation year]]",
-              "text": "[[FILL: one sentence about the school, for example its profile]]"
+              "text": "Graduated with the Altyn Belgi award for excellent studies."
             }
           ]
         }
@@ -92,19 +92,24 @@
           "heading": "Completed courses",
           "items": [
             {
-              "title": "[[FILL: completed subject 1]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Web Development",
+              "meta": "Completed",
+              "text": "Building web pages and applications: HTML, CSS, JavaScript and the client–server model."
             },
             {
-              "title": "[[FILL: completed subject 2]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Operating Systems",
+              "meta": "Completed",
+              "text": "Processes, threads, memory management, file systems and how programs use the OS."
             },
             {
-              "title": "[[FILL: completed subject 3]]",
-              "meta": "[[FILL: semester]]",
-              "text": "[[FILL: what you learned]]"
+              "title": "Object-Oriented Programming",
+              "meta": "Completed",
+              "text": "Classes, encapsulation, inheritance, polymorphism and designing code around objects."
+            },
+            {
+              "title": "Calculus",
+              "meta": "Completed",
+              "text": "Limits, derivatives and integrals, and using them to model change."
             }
           ]
         }
@@ -119,25 +124,46 @@
         {
           "heading": "Hobbies",
           "items": [
-            { "title": "[[FILL: hobby 1]]", "meta": "", "text": "[[FILL: one sentence]]" },
-            { "title": "[[FILL: hobby 2]]", "meta": "", "text": "[[FILL: one sentence]]" }
+            {
+              "title": "Basketball and volleyball",
+              "meta": "",
+              "text": "Played basketball through my school years; now I also play volleyball."
+            },
+            {
+              "title": "Guitar and ukulele",
+              "meta": "",
+              "text": "I play guitar and ukulele in my free time."
+            }
           ]
         },
         {
           "heading": "Achievements",
           "items": [
             {
-              "title": "Software engineer while studying",
-              "meta": "Tele2",
-              "text": "I work full-cycle on backend services: architecture, discussions with the business side, development, support and roll-out of new features."
+              "title": "Altyn Belgi",
+              "meta": "School",
+              "text": "Graduated from school with the Altyn Belgi award."
             },
-            { "title": "[[FILL: achievement]]", "meta": "[[FILL: year]]", "text": "[[FILL: one sentence]]" }
+            {
+              "title": "Java backend developer at Tele2",
+              "meta": "Since 2026",
+              "text": "Working on production backend services while studying: architecture, discussions with the business side, development, support and roll-out of new features."
+            }
           ]
         },
         {
           "heading": "Extracurricular activities",
           "items": [
-            { "title": "[[FILL: club, volunteering or event]]", "meta": "[[FILL: period]]", "text": "[[FILL: your role]]" }
+            {
+              "title": "Tech Orda",
+              "meta": "2025–2026",
+              "text": "Graduate of the Tech Orda IT education programme."
+            },
+            {
+              "title": "Kaspi Lab",
+              "meta": "2026",
+              "text": "Graduate of Kaspi Lab."
+            }
           ]
         }
       ]
@@ -172,7 +198,21 @@
         },
         {
           "heading": "Skills",
-          "tags": ["Java", "Spring Boot", "Oracle", "PostgreSQL", "SQL procedures", "LDAP authentication", "JUnit", "Mockito", "Grafana", "Git", "HTML", "CSS", "JavaScript"]
+          "tags": [
+            "Java",
+            "Spring Boot",
+            "Oracle",
+            "PostgreSQL",
+            "SQL procedures",
+            "LDAP authentication",
+            "JUnit",
+            "Mockito",
+            "Grafana",
+            "Git",
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ]
         }
       ]
     },
@@ -189,14 +229,17 @@
               "title": "Software architecture",
               "meta": "",
               "text": "I am interested in how large systems are designed, so I am considering the Enterprise Architecture elective (TOGAF, ArchiMate)."
-            },
-            { "title": "[[FILL: study goal]]", "meta": "", "text": "[[FILL: one sentence]]" }
+            }
           ]
         },
         {
           "heading": "Career",
           "items": [
-            { "title": "[[FILL: career goal]]", "meta": "", "text": "[[FILL: one or two sentences]]" }
+            {
+              "title": "International software or AI engineering",
+              "meta": "",
+              "text": "Next, I want to work at an international company as a software engineer or an AI engineer."
+            }
           ]
         }
       ]
