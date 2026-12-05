@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>{{ p.h1 }}</h1>
+{%- if p.get('lead') %}
+    <p class="lead">{{ p.lead }}</p>
+{%- endif %}
+{%- for s in p.sections %}
+    <section class="reveal" aria-labelledby="s{{ loop.index }}">
+      <h2 id="s{{ loop.index }}">{{ s.heading }}</h2>
+{%- if s.get('items') %}
+      <ul class="timeline">
+{%- for it in s['items'] %}
+        <li>
+          <h3>{{ it.title }}</h3>
+{%- if it.get('meta') %}
+          <p class="meta">{{ it.meta }}</p>
+{%- endif %}
+          <p>{{ it.text }}</p>
+{%- if it.get('link') %}
+          <p><a href="{{ site[it.link] }}" rel="noopener">{{ it.linkText }}</a></p>
+{%- endif %}
+        </li>
+{%- endfor %}
+      </ul>
+{%- endif %}
+{%- if s.get('tags') %}
+      <ul class="tags">
+{%- for tag in s.tags %}
+        <li>{{ tag }}</li>
+{%- endfor %}
+      </ul>
+{%- endif %}
+    </section>
+{%- endfor %}
+{% endblock %}

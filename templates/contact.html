@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>{{ p.h1 }}</h1>
+    <p class="lead">{{ p.lead }}</p>
+
+    <section class="reveal" aria-labelledby="links-heading">
+      <h2 id="links-heading">{{ p.channelsHeading }}</h2>
+      <ul class="contact-links">
+        <li><span>{{ p.emailLabel }}:</span> <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+        <li><span>{{ p.githubLabel }}:</span> <a href="{{ site.contact.github }}" rel="noopener">{{ site.contact.github | replace('https://', '') }}</a></li>
+{%- if site.contact.linkedin %}
+        <li><span>{{ p.linkedinLabel }}:</span> <a href="{{ site.contact.linkedin }}" rel="noopener">{{ site.contact.linkedin | replace('https://', '') }}</a></li>
+{%- endif %}
+      </ul>
+    </section>
+
+    <section class="reveal" aria-labelledby="form-heading">
+      <h2 id="form-heading">{{ p.formHeading }}</h2>
+      <p class="note">{{ p.formNote }}</p>
+      <noscript><p class="note">{{ t.ui.noJs }}</p></noscript>
+      <form id="contact-form" class="contact-form" novalidate
+            data-to="{{ site.contact.email }}"
+            data-subject="{{ p.form.subject }}"
+            data-err-name="{{ p.form.errName }}"
+            data-err-email="{{ p.form.errEmail }}"
+            data-err-message="{{ p.form.errMessage }}"
+            data-err-summary="{{ p.form.errSummary }}"
+            data-success="{{ p.form.success }}">
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <div class="field">
+          <label for="f-name">{{ p.form.name }}</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="f-name-err">
+          <p class="field-error" id="f-name-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-email">{{ p.form.email }}</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="f-email-err">
+          <p class="field-error" id="f-email-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-message">{{ p.form.message }}</label>
+          <textarea id="f-message" name="message" rows="6" required minlength="10" maxlength="2000" aria-describedby="f-message-err"></textarea>
+          <p class="field-error" id="f-message-err"></p>
+        </div>
+        <button type="submit" class="button">{{ p.form.submit }}</button>
+      </form>
+    </section>
+
+    <section id="privacy" class="reveal" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">{{ p.privacyHeading }}</h2>
+      <ul class="plain-list">
+{%- for line in p.privacy %}
+        <li>{{ line }}</li>
+{%- endfor %}
+      </ul>
+    </section>
+{% endblock %}

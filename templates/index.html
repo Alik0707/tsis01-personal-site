@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+    <section class="hero reveal">
+      <img class="avatar" src="../static/img/avatar.svg" alt="" width="96" height="96">
+      <div>
+        <h1>{{ p.h1 }}</h1>
+        <p class="lead">{{ p.lead }}</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="cards-heading">
+      <h2 id="cards-heading">{{ p.cardsHeading }}</h2>
+      <ul class="cards">
+{%- for name in pages if name != 'index' %}
+        <li class="card reveal">
+          <a href="{{ name }}.html">
+            <span class="card-title">{{ t.nav[name] }}</span>
+            <span class="card-text">{{ t.pages[name].summary }}</span>
+          </a>
+        </li>
+{%- endfor %}
+      </ul>
+    </section>
+{% endblock %}

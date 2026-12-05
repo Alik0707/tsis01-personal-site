@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="color-scheme" content="light dark">
+{%- if canonical %}
+  <link rel="canonical" href="{{ site.baseUrl }}/">
+{%- for l in languages %}
+  <link rel="alternate" hreflang="{{ l.lang }}" href="{{ site.baseUrl }}/{{ l.lang }}/index.html">
+{%- endfor %}
+{%- endif %}
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/style.css?v={{ version }}">
+</head>
+<body class="page-root">
+  <main id="main" class="wrap root-main">
+    <img class="avatar" src="/static/img/avatar.svg" alt="" width="96" height="96">
+{%- for l in languages %}
+    <p class="root-line" lang="{{ l.lang }}">{{ heading[l.lang] }}</p>
+{%- endfor %}
+    <ul class="root-langs">
+{%- for l in languages %}
+      <li><a class="button" href="/{{ l.lang }}/{{ target }}.html" hreflang="{{ l.lang }}" lang="{{ l.lang }}">{{ l.name }}</a></li>
+{%- endfor %}
+    </ul>
+  </main>
+</body>
+</html>

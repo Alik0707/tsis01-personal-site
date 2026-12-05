@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="{{ t.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ p.title }}</title>
+  <meta name="description" content="{{ p.description }}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="{{ site.baseUrl }}/{{ t.lang }}/{{ page }}.html">
+{%- for l in languages %}
+  <link rel="alternate" hreflang="{{ l.lang }}" href="{{ site.baseUrl }}/{{ l.lang }}/{{ page }}.html">
+{%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.baseUrl }}/">
+  <meta property="og:title" content="{{ p.title }}">
+  <meta property="og:description" content="{{ p.description }}">
+  <meta property="og:locale" content="{{ t.lang }}">
+  <link rel="icon" href="../static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../static/css/style.css?v={{ version }}">
+  <script>{{ inline_js | safe }}</script>
+  <script src="../static/js/main.js?v={{ version }}" defer></script>
+</head>
+<body class="page-{{ page }}">
+  <a class="skip-link" href="#main">{{ t.ui.skip }}</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="{{ t.person }} — {{ t.ui.home }}">{{ t.person }}</a>
+      <nav class="lang-switch" aria-label="{{ t.ui.language }}">
+        <ul>
+{%- for l in languages %}
+          <li><a href="../{{ l.lang }}/{{ page }}.html" hreflang="{{ l.lang }}" lang="{{ l.lang }}" title="{{ l.name }}"{% if l.lang == t.lang %} aria-current="true"{% endif %}><span aria-hidden="true">{{ l.short }}</span><span class="visually-hidden">{{ l.name }}</span></a></li>
+{%- endfor %}
+        </ul>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">{{ t.ui.menu }}</button>
+    </div>
+    <nav id="main-nav" class="main-nav" aria-label="{{ t.ui.mainNav }}">
+      <ul class="wrap">
+{%- for name in pages %}
+        <li><a href="{{ name }}.html"{% if name == page %} aria-current="page"{% endif %}>{{ t.nav[name] }}</a></li>
+{%- endfor %}
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+{% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 {{ t.person }} · {{ t.ui.footerPrivacy }} <a href="contact.html#privacy">{{ t.ui.privacyLink }}</a></p>
+      <p>{{ t.ui.lastUpdated }}: <time datetime="{{ site.lastUpdated }}">{{ site.lastUpdated }}</time> · <a href="{{ site.repository }}" rel="noopener">{{ t.ui.source }}</a></p>
+    </div>
+  </footer>
+</body>
+</html>
