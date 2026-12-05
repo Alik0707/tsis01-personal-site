@@ -22,8 +22,10 @@
     });
   }
 
-  // 2. Reveal animation
+  // 2. Reveal animation. Content is hidden only after this script has run,
+  //    so a failed script load can never leave the page blank.
   var items = document.querySelectorAll(".reveal");
+  document.documentElement.classList.add("motion");
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {

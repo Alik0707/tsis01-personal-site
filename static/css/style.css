@@ -127,8 +127,9 @@ p { margin: 0 0 0.75rem; }
 .contact-links li { margin-bottom: 0.4rem; overflow-wrap: anywhere; }
 .contact-links span { color: var(--muted); }
 
-/* Form */
-.contact-form { display: grid; gap: 1rem; max-width: 34rem; }
+/* Form: shown only when JavaScript runs, otherwise a no-JS browser would put the message into a GET URL */
+.contact-form { display: none; }
+.js .contact-form { display: grid; gap: 1rem; max-width: 34rem; }
 .field label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
 .field input, .field textarea {
   width: 100%; font: inherit; color: var(--text); background: var(--surface);
@@ -161,10 +162,10 @@ p { margin: 0 0 0.75rem; }
 .footer-row p { margin: 0.2rem 0; }
 
 /* Animation: content fades in once. Disabled for users who ask for less motion. */
-.js .reveal { opacity: 0; transform: translateY(8px); transition: opacity 0.5s ease, transform 0.5s ease; }
-.js .reveal.is-visible { opacity: 1; transform: none; }
+.motion .reveal { opacity: 0; transform: translateY(8px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.motion .reveal.is-visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
-  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .motion .reveal { opacity: 1; transform: none; transition: none; }
   .card a { transition: none; }
 }
 
@@ -182,5 +183,5 @@ p { margin: 0 0 0.75rem; }
 
 @media print {
   .site-header, .skip-link, .contact-form, .site-footer a { display: none; }
-  .js .reveal { opacity: 1; transform: none; }
+  .motion .reveal { opacity: 1; transform: none; }
 }

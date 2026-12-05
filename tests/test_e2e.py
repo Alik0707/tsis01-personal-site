@@ -170,6 +170,17 @@ def test_E11_works_without_javascript(browser, base_url):
     assert page.locator("#main-nav").is_visible()
     assert not page.locator(".menu-toggle").is_visible()
     assert page.evaluate("getComputedStyle(document.querySelector('.reveal')).opacity") == "1"
+    page.goto(f"{base_url}/kk/contact.html")
+    assert not page.locator("#contact-form").is_visible(), "no-JS form would leak the message into a GET URL"
+
+
+def test_E14_content_visible_if_script_fails_to_load(browser, base_url):
+    page = new_page(browser)
+    page.route("**/main.js*", lambda route: route.abort())
+    page.goto(f"{base_url}/ru/education.html")
+    page.wait_for_timeout(300)
+    opacities = page.evaluate("[...document.querySelectorAll('.reveal')].map(e => getComputedStyle(e).opacity)")
+    assert opacities and all(o == "1" for o in opacities)
 
 
 def test_E12_unknown_url_shows_404_page(browser, base_url):
