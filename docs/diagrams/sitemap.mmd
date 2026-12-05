@@ -1,0 +1,14 @@
+flowchart TD
+    ROOT["/ — language chooser"] --> KK["/kk/"]
+    ROOT --> RU["/ru/"]
+    ROOT --> EN["/en/"]
+    EN --> H["index — Home"]
+    EN --> E["education"]
+    EN --> SU["subjects"]
+    EN --> A["activities"]
+    EN --> P["projects"]
+    EN --> PL["plans"]
+    EN --> CO["contact (+ privacy statement)"]
+    KK -. "same 7 pages" .-> H
+    RU -. "same 7 pages" .-> H
+    NF["404.html — trilingual"]

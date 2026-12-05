@@ -1,0 +1,32 @@
+      1 FAILED tests/test_static.py::test_T13_release_has_no_placeholders - Assertion...
+      4 PASSED tests/test_e2e.py::test_E01_no_horizontal_scroll
+      1 PASSED tests/test_e2e.py::test_E02_language_switch_keeps_current_page
+      1 PASSED tests/test_e2e.py::test_E03_root_language_chooser
+      1 PASSED tests/test_e2e.py::test_E04_navigation_reaches_every_page
+      1 PASSED tests/test_e2e.py::test_E05_mobile_menu_toggle
+      1 PASSED tests/test_e2e.py::test_E06_desktop_has_no_menu_button
+      3 PASSED tests/test_e2e.py::test_E07_form_validation_messages
+      1 PASSED tests/test_e2e.py::test_E08_valid_form_passes_validation
+      1 PASSED tests/test_e2e.py::test_E09_skip_link_moves_focus_to_main
+      1 PASSED tests/test_e2e.py::test_E10_reduced_motion_shows_content_immediately
+      1 PASSED tests/test_e2e.py::test_E11_works_without_javascript
+      1 PASSED tests/test_e2e.py::test_E12_unknown_url_shows_404_page
+      1 PASSED tests/test_e2e.py::test_E13_no_console_errors_on_any_page
+      1 PASSED tests/test_e2e.py::test_E14_content_visible_if_script_fails_to_load
+     21 PASSED tests/test_static.py::test_T01_language_and_charset_declared
+     21 PASSED tests/test_static.py::test_T02_title_and_description
+      1 PASSED tests/test_static.py::test_T02b_titles_unique_per_language
+     21 PASSED tests/test_static.py::test_T03_language_switcher_keeps_page
+     21 PASSED tests/test_static.py::test_T04_internal_links_and_assets_resolve
+     21 PASSED tests/test_static.py::test_T05_images_have_alt
+     21 PASSED tests/test_static.py::test_T06_one_h1_and_no_skipped_heading_levels
+      1 PASSED tests/test_static.py::test_T07_kazakh_letters_survive_build
+     21 PASSED tests/test_static.py::test_T08_skip_link_and_landmarks
+      3 PASSED tests/test_static.py::test_T09_form_fields_have_labels_and_messages
+     21 PASSED tests/test_static.py::test_T10_no_third_party_scripts_or_styles
+      1 PASSED tests/test_static.py::test_T11_translations_have_same_structure
+      1 PASSED tests/test_static.py::test_T12_colour_contrast_meets_wcag_aa
+      1 PASSED tests/test_static.py::test_T14_deployment_files
+      1 SKIPPED  tests/test_e2e.py:205: set SHOTS=1 to save screenshots
+FAILED tests/test_static.py::test_T13_release_has_no_placeholders - Assertion...
+1 failed, 195 passed, 1 skipped in 12.81s

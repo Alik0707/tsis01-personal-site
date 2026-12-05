@@ -1,0 +1,5 @@
+Regression check for agentic-review findings R-04 and R-05 (run 2026-12-05)
+New tests E11 (extended) and E14 run against the code BEFORE the fixes (commit 089ab84):
+  E11  FAILED  assert not page.locator("#contact-form").is_visible()  -> form was visible without JavaScript
+  E14  FAILED  all reveal sections opacity == "1"                     -> page stayed blank when main.js failed to load
+Same tests AFTER the fixes (commit see git log "Apply agentic review"): both PASSED.

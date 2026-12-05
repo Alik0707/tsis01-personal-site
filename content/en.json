@@ -10,7 +10,7 @@
     "language": "Language",
     "mainNav": "Main navigation",
     "home": "Home page",
-    "footerPrivacy": "No cookies, analytics or trackers.",
+    "footerPrivacy": "No tracking cookies, analytics or trackers.",
     "lastUpdated": "Last updated",
     "privacyLink": "Privacy statement",
     "source": "Source code",
@@ -271,10 +271,10 @@
       },
       "privacyHeading": "Privacy statement",
       "privacy": [
-        "This website has no cookies, analytics, trackers or third-party scripts.",
+        "This website itself sets no cookies and uses no analytics, trackers or third-party scripts.",
         "The contact form does not store or send your data: everything stays in your browser until you send the email yourself.",
         "I publish only my name, education, studies and professional information. I do not publish my phone number, address, grades or documents.",
-        "The hosting provider (InfinityFree) may keep standard server logs, such as IP addresses, under its own policy."
+        "The hosting provider (InfinityFree) may keep standard server logs, such as IP addresses, and may set a technical anti-bot cookie under its own policy."
       ]
     }
   }

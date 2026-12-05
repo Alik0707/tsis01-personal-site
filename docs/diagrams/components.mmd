@@ -1,0 +1,25 @@
+flowchart LR
+    subgraph Source["Repository (source)"]
+        C1["content/site.json<br/>pages, links, base URL"]
+        C2["content/kk.json · ru.json · en.json<br/>all texts per language"]
+        T["templates/<br/>base · index · section · contact · root"]
+        S["static/<br/>css/style.css · js/main.js · img/*.svg"]
+        D["deploy/.htaccess"]
+        BP["build.py<br/>translation check · placeholder check · render"]
+        TS["tests/<br/>test_static.py · test_e2e.py"]
+    end
+    subgraph Dist["dist/ (release)"]
+        R["index.html · 404.html · sitemap.xml · robots.txt · .htaccess"]
+        L["kk/ · ru/ · en/<br/>7 pages each"]
+        SA["static/"]
+    end
+    C1 --> BP
+    C2 --> BP
+    T --> BP
+    S --> BP
+    D --> BP
+    BP --> R
+    BP --> L
+    BP --> SA
+    TS -. checks .-> Dist
+    Dist -- "FTP / File Manager" --> HOST["InfinityFree<br/>HTTPS subdomain"]

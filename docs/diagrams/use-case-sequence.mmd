@@ -1,0 +1,24 @@
+sequenceDiagram
+    autonumber
+    actor V as Visitor
+    participant B as Browser
+    participant H as InfinityFree (Apache)
+    participant JS as main.js
+    participant M as Email app
+    V->>B: Open https://<id>.freedev.app/
+    B->>H: GET /
+    H-->>B: 200 index.html (language chooser)
+    V->>B: Choose "Қазақша"
+    B->>H: GET /kk/index.html
+    H-->>B: 200 HTML (lang="kk", UTF-8) + CSS + JS
+    V->>B: Click "RU" in language switcher on /kk/projects.html
+    B->>H: GET /ru/projects.html
+    H-->>B: 200 same page in Russian
+    V->>B: Fill contact form and submit
+    B->>JS: submit event
+    alt invalid input
+        JS-->>B: show localized errors, aria-invalid, focus first bad field
+    else valid input
+        JS->>M: open mailto: with subject and body
+        Note over JS,M: No data is sent to the server
+    end
