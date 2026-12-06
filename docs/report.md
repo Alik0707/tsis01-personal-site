@@ -325,7 +325,7 @@ Automated: `python3 -m pytest tests -q` → **196 passed, 0 failed, 1 skipped (s
 | Item | Value |
 |---|---|
 | Public URL | https://alikhan-z.free.nf |
-| Release tag / final commit | `v1.0` / `ac7f673` |
+| Release tag / final commit | `v1.0` / `3c73223` |
 | Launch date | 6 December 2026 |
 | Screenshots | `evidence/screenshots/` (release build, 42 files: 21 pages × desktop/mobile) |
 | Hosting limitations | No PHP `mail()` on free plan (hence `mailto:`); InfinityFree anti-bot JavaScript check can block non-browser clients such as `curl`; daily hit limits; account may be suspended for inactivity; SSL must be issued manually; free subdomain only. |
