@@ -1,13 +1,25 @@
 {
-  "languages": ["kk", "ru", "en"],
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
   "defaultLanguage": "en",
-  "pages": ["index", "education", "subjects", "activities", "projects", "plans", "contact"],
+  "pages": [
+    "index",
+    "education",
+    "subjects",
+    "activities",
+    "projects",
+    "plans",
+    "contact"
+  ],
   "baseUrl": "https://[[FILL: student-id]].freedev.app",
   "contact": {
-    "email": "[[FILL: public contact email]]",
-    "github": "[[FILL: GitHub profile URL]]",
+    "email": "zanybekovalihan97@gmail.com",
+    "github": "https://github.com/Alik0707",
     "linkedin": ""
   },
-  "repository": "[[FILL: repository URL]]",
-  "lastUpdated": "2026-12-05"
+  "repository": "https://github.com/Alik0707/tsis01-personal-site",
+  "lastUpdated": "2026-12-06"
 }
