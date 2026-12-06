@@ -1,7 +1,7 @@
 # Software Engineering — TSIS #01: Vibe-Coded Personal Website
 
 **Student:** Alikhan Zhanybekov (Жаныбеков Алихан) · KBTU, School of Information Technology and Engineering, Computing Systems and Software (ВТиПО), 3rd year
-**Public URL:** ⟨https://STUDENT-ID.freedev.app⟩ · **Repository:** ⟨repository URL⟩ · **Release tag:** `v1.0`
+**Public URL:** https://alikhan-z.free.nf · **Repository:** https://github.com/Alik0707/tsis01-personal-site · **Release tag:** `v1.0`
 **AI tool / vibe-coding platform:** Claude (Anthropic) app, model *Claude Opus 5.5*, with code execution · **Dates:** 5–6 December 2026
 
 > Fields in ⟨angle brackets⟩ are filled in at launch (they do not exist before deployment).
@@ -80,7 +80,7 @@
 | B-2 | Content model (3 JSON files) + build script with translation/placeholder checks | Must | 1 | Done |
 | B-3 | Templates, navigation, language switcher, root chooser, 404 | Must | 1 | Done |
 | B-4 | Responsive CSS, dark mode, animation with reduced-motion | Must / Could | 1 | Done |
-| B-5 | Real personal content in kk / ru / en | Must | 2 | Done (school name pending) |
+| B-5 | Real personal content in kk / ru / en | Must | 2 | Done |
 | B-6 | Contact form with validation + privacy statement | Must | 1–2 | Done |
 | B-7 | Static + browser test suites, traceability | Must | 2 | Done |
 | B-8 | Agentic review and fixes | Must | 2 | Done |
@@ -208,7 +208,7 @@ Source: `docs/diagrams/components.mmd` (Mermaid).
 
 ### 6.1 Executed tests
 
-Automated: `python3 -m pytest tests -q` → **196 passed, 1 failed (T13: placeholders — passes after the last facts are filled), 0 errors**, 5 Dec 2026. Full output: `evidence/test-summary.txt`. Screenshots of all 42 page/viewport combinations: `evidence/screenshots/`.
+Automated: `python3 -m pytest tests -q` → **196 passed, 0 failed, 1 skipped (screenshot helper, run separately)**, 6 Dec 2026 (release build). Full output: `evidence/test-summary.txt`. Screenshots of all 42 page/viewport combinations: `evidence/screenshots/`.
 
 | Test | What it checks | Type | Result |
 |---|---|---|---|
@@ -224,7 +224,7 @@ Automated: `python3 -m pytest tests -q` → **196 passed, 1 failed (T13: placeho
 | T10 | no third-party scripts or styles | Static | Pass |
 | T11 | identical translation structure kk/ru/en | Static | Pass |
 | T12 | colour contrast ≥ 4.5:1 (light + dark) | Static | Pass |
-| T13 | no `[[FILL]]` placeholders in release | Release gate | Fail → Pass after facts |
+| T13 | no `[[FILL]]` placeholders in release | Release gate | Pass (failed until all facts were provided) |
 | T14 | `.htaccess` HTTPS redirect, 404, CSP hash; sitemap | Static | Pass |
 | E01 | no horizontal scroll at 320/390/768/1280 px, 21 pages each | Browser | Pass |
 | E02 | switch en → kk → ru → en keeps Projects page | Browser | Pass |
@@ -256,7 +256,7 @@ Automated: `python3 -m pytest tests -q` → **196 passed, 1 failed (T13: placeho
 |---|---|---|---|
 | AC-01 | FR-01, NFR-09 | E03, T01 | Pass |
 | AC-02 | FR-02 | T03, E02 | Pass |
-| AC-03 | FR-05 | T13 (facts), manual review, screenshots | Pass after school name |
+| AC-03 | FR-05 | T13 (facts), manual review, screenshots | Pass |
 | AC-04 | FR-06 | manual review, screenshots | Pass |
 | AC-05 | NFR-01 | E01 | Pass |
 | AC-06 | FR-03 | E04, E05, E06, T08 | Pass |
@@ -287,7 +287,7 @@ Automated: `python3 -m pytest tests -q` → **196 passed, 1 failed (T13: placeho
 - **Secrets:** none needed; hosting/FTP passwords never committed; `.htaccess` denies access to `.json/.py/.md` if uploaded by mistake.
 - **Authentication:** not used (DD-5).
 - **Graceful failure:** trilingual 404; site fully readable without JavaScript (E11, E14); no console errors (E13).
-- **Backup:** Git repository (remote ⟨GitHub⟩) + tagged release archive `release-v1.0.zip`.
+- **Backup:** Git repository (remote GitHub) + tagged release archive `release-v1.0.zip`.
 
 ---
 
@@ -314,7 +314,7 @@ Automated: `python3 -m pytest tests -q` → **196 passed, 1 failed (T13: placeho
 
 ### 8.1 Deployment steps
 
-1. Created a free InfinityFree account and subdomain ⟨STUDENT-ID.freedev.app⟩ (no purchases).
+1. Created a free InfinityFree account and subdomain alikhan-z.free.nf (no purchases).
 2. `python3 build.py --release` → `dist/`.
 3. Uploaded the contents of `dist/` (incl. `.htaccess`) into `htdocs/` via the File Manager / FTP.
 4. Installed the free SSL certificate in the control panel; checked that `http://` redirects to `https://`.
@@ -324,7 +324,7 @@ Automated: `python3 -m pytest tests -q` → **196 passed, 1 failed (T13: placeho
 
 | Item | Value |
 |---|---|
-| Public URL | ⟨https://STUDENT-ID.freedev.app⟩ |
+| Public URL | https://alikhan-z.free.nf |
 | Release tag / final commit | `v1.0` / ⟨commit id⟩ |
 | Launch date | ⟨date⟩ |
 | Screenshots | `evidence/screenshots/` (local build, 42 files); ⟨live screenshots⟩ |

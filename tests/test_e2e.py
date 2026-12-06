@@ -1,7 +1,7 @@
 """Browser tests with Playwright (Chromium / Google Chrome).
 
 Local:     python3 -m pytest tests/test_e2e.py            (serves dist/ on a free port)
-Deployed:  BASE_URL=https://<id>.freedev.app python3 -m pytest tests/test_e2e.py
+Deployed:  BASE_URL=https://alikhan-z.free.nf python3 -m pytest tests/test_e2e.py
 Set SHOTS=1 to save screenshots to evidence/screenshots/.
 """
 import functools

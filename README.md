@@ -26,7 +26,7 @@ pip install jinja2 pytest playwright          # build + test dependencies (not n
 python3 build.py                              # dev build into dist/ (warns about [[FILL: ...]] placeholders)
 python3 build.py --release                    # release build: fails if a placeholder or translation gap remains
 python3 -m pytest tests -q                    # all tests against dist/
-BASE_URL=https://<id>.freedev.app python3 -m pytest tests/test_e2e.py -q   # same browser tests on the live site
+BASE_URL=https://alikhan-z.free.nf python3 -m pytest tests/test_e2e.py -q   # same browser tests on the live site
 SHOTS=1 python3 -m pytest tests/test_e2e.py -k screenshots                 # save screenshots to evidence/
 python3 -m http.server -d dist 8000           # preview locally
 ```
